@@ -1,0 +1,10 @@
+{
+  "name": "sample-node-backend",
+  "version": "1.0.0",
+  "description": "Sample Node.js backend with health endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
